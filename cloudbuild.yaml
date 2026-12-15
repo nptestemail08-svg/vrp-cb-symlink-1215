@@ -1,0 +1,6 @@
+steps:
+- name: ubuntu
+  entrypoint: sh
+  args: ['-c', 'exit 0']
+options:
+  logging: NONE
