@@ -1,6 +1,0 @@
-steps:
-- name: ubuntu
-  entrypoint: sh
-  args: ['-c', 'exit 42']
-options:
-  logging: NONE
